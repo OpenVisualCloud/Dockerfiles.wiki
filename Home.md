@@ -10,7 +10,7 @@ If for some reason, dockers are not part of your project ingredients, the projec
 ### How to Contribute
 We welcome community contributions to the Open Visual Cloud Dockerfiles repository. If you have an idea how to improve the product, please share it with us doing the following steps:
 
-* Make sure you can build the product and run all tests and samples with your patch
+* Make sure you can build the product and run tests with your patch
 * In case of a larger feature, provide a relevant unit tests on https://github.com/OpenVisualCloud/Dockerfiles/tree/master/test
 * Submit a pull request at https://github.com/OpenVisualCloud/Dockerfiles/pulls
 We will review your contribution and, if any additional fixes or modifications are necessary, may give some feedback to guide you. When accepted, your pull request will be merged into GitHub* repositories.
