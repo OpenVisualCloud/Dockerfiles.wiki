@@ -4,7 +4,7 @@ Find the platform, OS and image of your needs. Copy and integrate it into your o
 
 If for some reason, dockers are not part of your project ingredients, the project can be a reference if you need to build software stacks such as FFmpeg and GStreamer during bare metal installation.
 ### Release
-* v1.0 - Mar 2019: GST & FFMPEG plugin for SVT & video analytic, Code freeze: 27 Mar 2019
+* [v1.0](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v1.0) - Mar 30 2019
 * [v0.2](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v0.2) - Mar 4 2019
 * [v0.1](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v0.1) - Jan 29 2019
 ### How to Contribute
