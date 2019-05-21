@@ -21,7 +21,7 @@ Open Visual Cloud Dockerfiles is licensed under BSD 3-Clause "New" or "Revised" 
 
 ### Release Process
 1. Create release branch from Master to support preparation of a new production release, i.e. regression test, bug fix before a release. 
-2. Release branch only allows for minor bug fixes and preparing meta-data for a release. Master is kept on open for community development during a release cycle. Bug fixes on release branch should be merged into Master.
+2. Release branch only allows for minor bug fixes and preparing meta-data for a release. Master is still kept on open for community development during a release cycle. Bug fixes on release branch should be merged into Master.
 3. Once passed full test and approved the release, tag the release.
 * Goto releases
 * Click ‘Draft a new release’
