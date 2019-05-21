@@ -19,5 +19,17 @@ We will review your contribution and, if any additional fixes or modifications a
 
 Open Visual Cloud Dockerfiles is licensed under BSD 3-Clause "New" or "Revised" License. By contributing to the project, you agree to the license and copyright terms therein and release your contribution under these terms.
 
+### Release Process
+1. Create release branch from Master to support preparation of a new production release, i.e. regression test, bug fix before a release. 
+2. Release branch only allows for minor bug fixes and preparing meta-data for a release. Master is kept on open for community development during a release cycle. Bug fixes on release branch should be merged into Master.
+3. Once passed full test and approved the release, tag the release.
+* Goto releases
+* Click ‘Draft a new release’
+* Enter the version
+* Select the correct branch 
+* Set the release title
+* Update release notes - new features, bug fixes, known issues etc.
+4. Update Wiki Page for release announcement.
+
 ### Support
 Pls. report issue to [Github Issues](https://github.com/OpenVisualCloud/Dockerfiles/issues)
