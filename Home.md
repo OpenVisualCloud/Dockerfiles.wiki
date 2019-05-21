@@ -15,6 +15,8 @@ We welcome community contributions to the Open Visual Cloud Dockerfiles reposito
 * Submit a pull request at https://github.com/OpenVisualCloud/Dockerfiles/pulls
 We will review your contribution and, if any additional fixes or modifications are necessary, may give some feedback to guide you. When accepted, your pull request will be merged into GitHub* repositories.
 
+![Dockerfiles Open Source Development Flow](https://user-images.githubusercontent.com/33681822/58065387-65ef1e00-7b3a-11e9-98c7-b900a7ab8ebb.PNG)
+
 Open Visual Cloud Dockerfiles is licensed under BSD 3-Clause "New" or "Revised" License. By contributing to the project, you agree to the license and copyright terms therein and release your contribution under these terms.
 
 ### Support
