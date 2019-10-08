@@ -8,6 +8,7 @@ If for some reason, dockers are not part of your project ingredients, the projec
 * [v1.0](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v1.0) - Mar 30 2019
 * [v0.2](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v0.2) - Mar 4 2019
 * [v0.1](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v0.1) - Jan 29 2019
+* [v19.10](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v19.10) - Oct 8 2019
 ### How to Contribute
 We welcome community contributions to the Open Visual Cloud Dockerfiles repository. If you have an idea how to improve the product, please share it with us doing the following steps:
 
