@@ -1,6 +1,5 @@
 ### Data Time/Time Zone
-Make sure your host datetime and timezone are configured properly. When you see below errors, 
-
+Make sure your host datetime and timezone are configured properly. Follow the [instructions](#https://www.digitalocean.com/community/tutorials/how-to-set-up-time-synchronization-on-ubuntu-18-04) to setup host date and time, when you see below errors:
 ```bash
 Step 91/96 : RUN DEBIAN_FRONTEND=noninteractive apt-get update && apt-get install -y -q --no-install-recommends libass-dev libfreetype6-dev zlib1g-dev libssl-dev
 ---> Running in 4edb79266250
