@@ -86,4 +86,8 @@ make[1]: *** [Xeon/ubuntu-16.04/media/ffmpeg/CMakeFiles/build_xeon_ffmpeg_ubuntu
 Makefile:94: recipe for target 'all' failed
 make: *** [all] Error 2
 ```
-For such an issue, it is probably related to DNS configuration on your host. Open DNS configure file /etc/resolv.conf, make sure the value of "nameserver" and "search" are correct.
+For such an issue, it is probably related to DNS configuration on your host. You can esaily fix it as:
+* Open DNS configure file /etc/resolv.conf;
+* Make sure the value of "nameserver" and "search" are correct;
+* Save the file; 
+* Build the docker again by the command: make.
