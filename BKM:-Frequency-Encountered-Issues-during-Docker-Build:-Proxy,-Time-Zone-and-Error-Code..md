@@ -19,7 +19,7 @@ Makefile:94: recipe for target 'all' failed
 make: *** [all] Error 2
 
 ```
-Use below commands to simpliy fix datatime and timezone issue, refert to the [instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-time-synchronization-on-ubuntu-18-04) for more BKMs related to datatime and timezone setup.
+Use below commands to simpliy fix datatime and timezone issue, or refert to the [instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-time-synchronization-on-ubuntu-18-04) for more BKMs related to datatime and timezone setup.
 * Check datetime and timezone:
 ```
 date
