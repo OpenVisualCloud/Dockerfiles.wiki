@@ -1,5 +1,5 @@
-### Data Time/Time Zone
-Make sure your host datetime and timezone are configured properly. Follow the [instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-time-synchronization-on-ubuntu-18-04) to setup host date and time, when you see below errors during docker build:
+### Datatime/Timezone
+Make sure your host datetime and timezone are configured properly, typically build issue related to datatime and timezone looks like below:
 ```bash
 Step 91/96 : RUN DEBIAN_FRONTEND=noninteractive apt-get update && apt-get install -y -q --no-install-recommends libass-dev libfreetype6-dev zlib1g-dev libssl-dev
 ---> Running in 4edb79266250
@@ -18,4 +18,21 @@ make[1]: *** [Xeon/ubuntu-18.04/analytics/ffmpeg/CMakeFiles/build_xeon_dldt_ffmp
 Makefile:94: recipe for target 'all' failed
 make: *** [all] Error 2
 
+```
+Use below command to fix datatime and timezone issue, more details can refert to the [instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-time-synchronization-on-ubuntu-18-04).
+* Check datetime and timezone:
+```
+date
+```
+* Change datetime:
+```
+sudo date -s "Dec 10 2019 15:54:00"
+```
+* List timezone:
+```
+sudo timedatectl list-timezones
+```
+* Change timezone:
+```
+sudo timedatectl set-timezone America/Los_Angele
 ```
