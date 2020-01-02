@@ -7,7 +7,7 @@
 
 ### Framework & Technology
 - [FFmpeg Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/ffmpeg.md)   
-- [GST Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/gst.md)  
+- [GStreamer Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/gst.md)  
 - [NGINX Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/nginx.md)   
 - [Scalable Video Technology](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/svt.md)  
 - [Intel® OSPRay](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/ospray.md)  
