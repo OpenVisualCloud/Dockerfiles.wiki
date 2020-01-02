@@ -10,7 +10,7 @@
 - [GST Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/gst.md)  
 - [NGINX Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/nginx.md)   
 - [SVT Technology](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/svt.md)  
-- [Intel® OSPRay Technology](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/ospray.md)  
+- [Intel® OSPRay](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/ospray.md)  
 - [Open WebRTC Toolkit](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/owt.md)  
 
 ### BKM
