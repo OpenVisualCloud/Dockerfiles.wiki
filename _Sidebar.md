@@ -4,6 +4,7 @@
 ### Setup
 - [Build Options](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/cmake.md)  
 - [Alternative Repos](https://github.com/OpenVisualCloud/Dockerfiles/wiki/BKM:-Alternative-Repositories)
+- [Setup VCAC-A](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/VCAC-A/README.md)   
 
 ### Framework & Technology
 - [FFmpeg Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/ffmpeg.md)   
