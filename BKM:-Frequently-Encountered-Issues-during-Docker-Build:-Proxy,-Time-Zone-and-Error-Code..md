@@ -25,7 +25,7 @@ date
 ```
 * Change datetime:
 ```
-sudo date -s "Dec 10 2019 15:54:00"
+sudo date -s "9 Jan 2019 15:54:00"
 ```
 * List timezone:
 ```
