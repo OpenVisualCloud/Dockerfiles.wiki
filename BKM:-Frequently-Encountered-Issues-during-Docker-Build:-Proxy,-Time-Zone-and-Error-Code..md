@@ -33,7 +33,7 @@ sudo timedatectl list-timezones
 ```
 * Change timezone:
 ```
-sudo timedatectl set-timezone America/Los_Angele
+sudo timedatectl set-timezone America/Los_Angeles
 ```
 
 # Domain name resolution(DNS)
