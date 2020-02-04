@@ -9,7 +9,7 @@ sudo chown root.docker /home/docker
 sudo chmod 700 /home/docker
 ```
 
-- Modify the docker configuration `/etc/docker/daemon.json` to point to the new directory:  
+- Modify `/etc/docker/daemon.json` to point to the new directory:  
 
 ```json
 {
