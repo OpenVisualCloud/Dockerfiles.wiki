@@ -4,6 +4,7 @@ Find the platform, OS and image of your needs. Copy and integrate it into your o
 
 If for some reason, dockers are not part of your project ingredients, the project can be a reference if you need to build software stacks such as FFmpeg and GStreamer during bare metal installation.
 ### Release
+* [v20.2](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v20.2) - Feb 09 2020
 * [v20.1](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v20.1) - Jan 11 2020
 * [v19.11](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v19.11) - Nov 27 2019
 * [v19.10.1](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v19.10.1) - Oct 22 2019
