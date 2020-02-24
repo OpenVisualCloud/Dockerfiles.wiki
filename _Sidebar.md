@@ -1,10 +1,14 @@
 ### Introduction
 - [Open Visual Cloud Building Blocks](https://github.com/OpenVisualCloud/Dockerfiles/wiki/INTRO:-Open-Visual-Cloud-Building-Blocks)
 
-### Setup
+### Platform and Images
+- [Xeon and Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/Xeon/README.md)  
+- [VCAC-A and Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/VCAC-A/README.md)     
+- [QAT and Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/QAT/README.md)  
+- [XeonE3 and Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/XeonE3/README.md)  
+- [VCA2 and Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/VCA2/README.md)  
 - [Build Options](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/cmake.md)  
 - [Alternative Repos](https://github.com/OpenVisualCloud/Dockerfiles/wiki/BKM:-Alternative-Repositories)
-- [Setup VCAC-A](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/VCAC-A/README.md)   
 
 ### Framework & Technology
 - [FFmpeg Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/ffmpeg.md)   
