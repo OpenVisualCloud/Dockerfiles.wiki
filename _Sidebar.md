@@ -10,7 +10,7 @@
 - [XeonE3 Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/XeonE3/README.md)  
 - [VCA2 Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/VCA2/README.md)  
 
-### Framework & Technology
+### Frameworks
 - [FFmpeg Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/ffmpeg.md)   
 - [GStreamer Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/gst.md)  
 - [NGINX Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/nginx.md)   
