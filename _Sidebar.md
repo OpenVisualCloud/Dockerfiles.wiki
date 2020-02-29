@@ -3,7 +3,7 @@
 - [Build Options](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/cmake.md)  
 - [Alternative Repos](https://github.com/OpenVisualCloud/Dockerfiles/wiki/BKM:-Alternative-Repositories)
 
-### Platform Images
+### Docker Images
 - [Xeon Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/Xeon/README.md)  
 - [VCAC-A Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/VCAC-A/README.md)     
 - [QAT Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/QAT/README.md)  
