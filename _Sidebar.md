@@ -4,11 +4,11 @@
 - [Alternative Repos](https://github.com/OpenVisualCloud/Dockerfiles/wiki/BKM:-Alternative-Repositories)
 
 ### Docker Images
-- [Xeon Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/Xeon/README.md)  
-- [VCAC-A Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/VCAC-A/README.md)     
-- [QAT Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/QAT/README.md)  
-- [XeonE3 Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/XeonE3/README.md)  
-- [VCA2 Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/VCA2/README.md)  
+- [Xeon Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/Xeon#docker-images)  
+- [VCAC-A Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/VCAC-A#upload-images-onto-the-vcac-a)     
+- [QAT Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/QAT#run-docker-images)  
+- [XeonE3 Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/XeonE3#docker-images)  
+- [VCA2 Images](https://github.com/OpenVisualCloud/Dockerfiles/tree/master/VCA2#docker-images)  
 
 ### Frameworks
 - [FFmpeg Framework](https://github.com/OpenVisualCloud/Dockerfiles/blob/master/doc/ffmpeg.md)   
