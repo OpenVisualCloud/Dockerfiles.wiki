@@ -25,5 +25,5 @@
 - [Reduce OpenVINO Size in Deployment](https://github.com/OpenVisualCloud/Dockerfiles/wiki/BKM:-How-to-Reduce-Size-of-the-OpenVINO-Installation-in-Deployment)   
 - [Properly Reset Kubernetes](https://github.com/OpenVisualCloud/Dockerfiles/wiki/BKM:-Properly-Reset-Kubernetes-for-Rejoining-or-Re-installation)   
 - [Change Docker Data Location](https://github.com/OpenVisualCloud/Dockerfiles/wiki/BKM:-Change-Docker-Data-Location)  
-
+- [List and Delete iptables Rules](https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules)  
 
