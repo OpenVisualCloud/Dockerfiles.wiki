@@ -6,17 +6,10 @@ If for some reason, dockers are not part of your project ingredients, the projec
 ### Release
 * [v20.3](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v20.3) - Mar 06 2020
 * [v20.2](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v20.2) - Feb 09 2020
-* [v20.1](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v20.1) - Jan 11 2020
-* [v19.11](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v19.11) - Nov 27 2019
-* [v19.10.1](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v19.10.1) - Oct 22 2019
-* [v19.10](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v19.10) - Oct 8 2019
-* [v1.2](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v1.2) - July 11 2019
-* [v1.1](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v1.1) - Jun 28 2019
-* [v1.0](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v1.0) - Mar 30 2019
-* [v0.2](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v0.2) - Mar 4 2019
-* [v0.1](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v0.1) - Jan 29 2019
+* [v20.1](https://github.com/OpenVisualCloud/Dockerfiles/releases/tag/v20.1) - Jan 11 2020   
+* [older releases](https://github.com/OpenVisualCloud/Dockerfiles/releases)     
 
-Note: From Oct year 2019, release version follow new rules: Year.Month.Version
+Note: From Oct year 2019, the release version followes the convention: Year.Month.MinorVersion
 
 ### How to Contribute
 We welcome community contributions to the Open Visual Cloud Dockerfiles repository. If you have an idea how to improve the product, please share it with us doing the following steps:
