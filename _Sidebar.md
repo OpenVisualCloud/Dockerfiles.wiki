@@ -26,4 +26,6 @@
 - [Properly Reset Kubernetes](https://github.com/OpenVisualCloud/Dockerfiles/wiki/BKM:-Properly-Reset-Kubernetes-for-Rejoining-or-Re-installation)   
 - [Change Docker Data Location](https://github.com/OpenVisualCloud/Dockerfiles/wiki/BKM:-Change-Docker-Data-Location)  
 - [List and Delete iptables Rules](https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules)  
+- [How to build NEO for OpenCL on CentOS](https://github.com/OpenVisualCloud/Dockerfiles/wiki/BKM:-How-to-build-NEO-for-OpenCL-on-CentOS)  
+
 
