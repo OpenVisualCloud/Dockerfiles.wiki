@@ -21,9 +21,9 @@ setup-cert.sh
 ```
 
 The script [`setup-cert.sh`](script/setup-cert.sh) generates a root CA, an intermediate CA (your domain), and a server certificate. The script generates the following files:  
-- **`ca-<domain>.cert.crt, <domain>.cert.crt`**: These certificate files are to be installed to any Ubuntu machines.  
-- **`<domain>-chain.cert.pem`**: This certificate is to be installed to any CentOS machines.    
-- **`copy-cert.sh`**: This is a (generated) script to install the certificates to any worker machines.  
+- **`ca-<domain>.cert.crt, <domain>.cert.crt`**: These certificate files are to be installed to any Ubuntu nodes.  
+- **`<domain>-chain.cert.pem`**: This certificate is to be installed to any CentOS nodes.    
+- **`copy-cert.sh`**: This is a (generated) script to install the certificates.  
 
 ### Install Certificate:  
 
