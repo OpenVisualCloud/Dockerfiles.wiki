@@ -20,7 +20,7 @@ The script [`setup-cert.sh`](#setup-certsh) generates a root CA, an intermediate
 
 ### Install Certificate:  
 
-Copy the above three files to any Ubuntu or CentOS master node and worker nodes. Run the `copy-cert.sh` to install the certificates to the trusted local certificate store.    
+Copy the above three files to any Ubuntu or CentOS master node and worker nodes. Run the `copy-cert.sh` script to install the certificates to the trusted local certificate store.    
 
 ### Setup Docker Registry:
 
