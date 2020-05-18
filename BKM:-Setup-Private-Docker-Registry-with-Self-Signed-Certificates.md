@@ -3,9 +3,9 @@ This article describes the steps to setup a private docker registry with self-si
 
 ### Prerequisite:
 
-Assume your private docker registry machine is properly configured to have a fully qualified domain name, that is, `hostname -d` and `hostname -f` show your valid domain name and your DNS-resolvable hostname.   
+- Assume your private docker registry machine is properly configured to have a fully qualified domain name, that is, `hostname -d` and `hostname -f` show your valid domain name and your DNS-resolvable hostname.   
 
-If you use any proxy settings, please do this on all cluster nodes: append `<hostname>` to your `no_proxy` setting in `/etc/environment` and in `/etc/systemd/system/docker.service.d/proxy.conf`, and then   
+- If you use any proxy settings, please do this on all cluster nodes: append `<hostname>` to your `no_proxy` setting in `/etc/environment` and in `/etc/systemd/system/docker.service.d/proxy.conf`, and then   
 
 ```bash
 sudo systemctl daemon-reload
@@ -31,7 +31,7 @@ Copy the above three files to any Ubuntu or CentOS master node and worker nodes.
 
 ### Setup Docker Registry:
 
-On your private registry machine, run the following script to launch the docker registry:  
+Run the following script to launch the docker registry:  
 
 ```bash
 cd registry
@@ -51,4 +51,6 @@ Verify that you can access your docker registry:
 ```
 curl -vvv https://<hostname>:10443/v2
 ```
+
+If there is no error in the TLS handshake, you are ready to use `docker push`.  
 
