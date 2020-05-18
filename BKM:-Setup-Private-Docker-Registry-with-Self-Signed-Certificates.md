@@ -27,7 +27,7 @@ The script [`setup-cert.sh`](script/setup-cert.sh) generates a root CA, an inter
 
 ### Install Certificate:  
 
-Copy the above three files to any Ubuntu or CentOS master node and worker nodes. Run the `copy-cert.sh` script to install the certificates to the trusted local certificate store.    
+Copy the certificates and script to each cluster node, and run the `copy-cert.sh` script to install the certificates to the trusted local certificate store.    
 
 ### Setup Docker Registry:
 
