@@ -44,3 +44,10 @@ Verify that you can access your docker registry:
 ```
 curl -vvv https://<hostname>:10443/v2
 ```
+
+If you use any proxy settings, please append `<hostname>` to your `no_proxy` setting in `/etc/environment` and in `/etc/systemd/system/docker.service.d/proxy.conf`, and then   
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl restart docker
+```
