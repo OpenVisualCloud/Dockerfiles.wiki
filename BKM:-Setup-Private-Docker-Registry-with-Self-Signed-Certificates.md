@@ -27,8 +27,12 @@ The script [`setup-cert.sh`](script/setup-cert.sh) generates a root CA, an inter
 
 ### Install Certificate:  
 
-Copy the certificates and script to each cluster node, and run the `copy-cert.sh` script to install the certificates to the trusted local certificate store.    
+Copy the certificates and script to each cluster node, and run the `copy-cert.sh` script to install the certificates to the trusted local certificate store. Then restart your docker:   
 
+```bash
+sudo systemctl restart docker
+```
+ 
 ### Setup Docker Registry:
 
 Run the following script to launch the docker registry:  
