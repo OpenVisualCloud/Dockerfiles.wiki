@@ -2,7 +2,20 @@
 For any reason if you have to reset Kubernetes for rejoining a cluster or re-installation, you have to use more than `kubeadm reset`. The recommended steps are as follows:   
 
 ```sh
-kubeadm reset
+kubeadm reset --force
+```
+
+If the above command failed, run the following commands:  
+
+```sh
+rm -rf /etc/kubernetes/*
+rm -rf $HOME/.config
+kubeadm reset --force
+```
+
+Then:    
+
+```sh
 ip link delete cni0
 rm -rf /etc/cni
 rm -rf /var/lib/cni
