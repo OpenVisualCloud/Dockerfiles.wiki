@@ -32,8 +32,14 @@ sudo rm -rf /var/lib/docker
 
 - Change the Kubelet data folder
 
-Add `--root-dir=/home/kubelet` to the kubelet options in `/usr/lib/systemd/system/kubelet.service.d/10-kubeadm.conf`.    
+Add `--root-dir=/home/kubelet` to the kubelet options in `/usr/lib/systemd/system/kubelet.service.d/10-kubeadm.conf`, as follows:
+```
+[Service]
+...
+ExecStart=/usr/bin/kubelet $KUBELET_KUBECONFIG_ARGS $KUBELET_CONFIG_ARGS $KUBELET_KUBEADM_ARGS $KUBELET_EXTRA_ARGS --root-dir=/home/kubelet
+```    
  
+Then perform the following operations:   
 ```bash
 sudo mkdir /home/kubelet
 sudo systemctl daemon-reload
