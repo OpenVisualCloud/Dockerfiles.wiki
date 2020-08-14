@@ -40,3 +40,35 @@ sudo systemctl daemon-reload
 sudo systemctl restart kubelet
 ```
 
+- To test if Kubernetes properly recognizes your new data folder, try the following script:  
+
+```yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: test
+  labels:
+     app: test
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: test
+  template:
+    metadata:
+      labels:
+        app: test
+    spec:
+      enableServiceLinks: false
+      containers:
+        - name: test
+          image: busybox
+          imagePullPolicy: IfNotPresent
+          command: ["sh","-c","while true; do df -h /mnt; sleep 1; done"]
+          volumeMounts:
+            - mountPath: /mnt
+              name: storage
+      volumes:
+        - name: storage
+          emptyDir: {}
+```
