@@ -30,7 +30,7 @@ sudo systemctl start docker
 sudo rm -rf /var/lib/docker
 ```
 
-- Change the Kubelet data folder
+### Change the Kubelet data folder
 
 Add `--root-dir=/home/kubelet` to the kubelet options in `/usr/lib/systemd/system/kubelet.service.d/10-kubeadm.conf`, as follows:
 ```
