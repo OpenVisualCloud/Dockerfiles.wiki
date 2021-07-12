@@ -1,8 +1,8 @@
-#!/bin/bash -e
+#!/bin/bash -xe
 
 hostname=$(hostname -f)
 issuer=$(hostname -d)
-ca="ca-$issuer"
+ca="$issuer-ca"
 chain="$issuer-chain"
 
 rm -rf ca
@@ -303,7 +303,7 @@ openssl x509 -outform pem -in certs/$ca.cert.pem -out certs/$ca.cert.crt
 openssl genrsa -out $issuer/private/$hostname.key.pem 2048
 chmod 400 $issuer/private/$hostname.key.pem
 
-openssl req -config $issuer/openssl.cnf -key $issuer/private/$hostname.key.pem -new -sha256 -out $issuer/csr/$hostname.csr.pem -subj "/C=US/ST=OR/O=Intel/CN=$hostname" -
+openssl req -config $issuer/openssl.cnf -key $issuer/private/$hostname.key.pem -new -sha256 -out $issuer/csr/$hostname.csr.pem -subj "/C=US/ST=OR/O=Intel/CN=$hostname"
 
 yes | openssl ca -config $issuer/openssl.cnf -extensions server_cert -days 375 -notext -md sha256 -in $issuer/csr/$hostname.csr.pem -out $issuer/certs/$hostname.cert.pem
 chmod 444 $issuer/certs/$hostname.cert.pem
@@ -334,4 +334,6 @@ fi
 EOF
 
 chmod a+rx copy-cert.sh
-rm -rf ca
+mkdir -p certs
+cat ca/$issuer/certs/$hostname.cert.pem ca/$issuer/certs/$chain.cert.pem | sudo tee certs/$hostname.cert.pem > /dev/null
+sudo cp ca/$issuer/private/$hostname.key.pem certs
