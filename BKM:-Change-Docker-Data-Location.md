@@ -36,7 +36,7 @@ If you haven't, create a containerd configuration file as follows:
 
 ```
 sudo mkdir -p /etc/containerd
-containerd default | sudo tee /etc/containerd/config.toml
+containerd config default | sudo tee /etc/containerd/config.toml
 ```
 
 Change the containerd data storage to `/home/containerd`:
