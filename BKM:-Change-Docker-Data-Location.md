@@ -43,7 +43,8 @@ Change the containerd data storage to `/home/containerd`:
 
 ```
 sed -i 's|^root =.*|root = "/home/containerd"|' /etc/containerd/config.toml
-sudo mkdir -p /mnt/containerd
+sudo mkdir -p /home/containerd
+sudo systemctl stop containerd
 sudo rm -rf /var/lib/containerd
 sudo systemctl restart containerd
 ```
