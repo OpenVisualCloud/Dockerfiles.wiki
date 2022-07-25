@@ -35,6 +35,7 @@ sudo rm -rf /var/lib/docker
 If you haven't, create a containerd configuration file as follows:
 
 ```
+sudo mkdir -p /etc/containerd
 containerd default | sudo tee /etc/containerd/config.toml
 ```
 
