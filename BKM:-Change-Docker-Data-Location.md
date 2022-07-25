@@ -30,6 +30,23 @@ sudo systemctl start docker
 sudo rm -rf /var/lib/docker
 ```
 
+### Change Containerd Data Folder
+
+If you haven't, create a containerd configuration file as follows:
+
+```
+containerd default | sudo tee /etc/containerd/config.toml
+```
+
+Change the containerd data storage to `/home/containerd`:
+
+```
+sed -i 's|^root =.*|root = /home/containerd|' /etc/containerd/config.toml
+sudo mkdir -p /mnt/containerd
+sudo rm -rf /var/lib/containerd
+sudo systemctl restart containerd
+```
+
 ### Change the Kubelet data folder
 
 Add `--root-dir=/home/kubelet` to the kubelet options in `/usr/lib/systemd/system/kubelet.service.d/10-kubeadm.conf`, as follows:
