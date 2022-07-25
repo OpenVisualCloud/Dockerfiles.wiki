@@ -42,7 +42,7 @@ containerd default | sudo tee /etc/containerd/config.toml
 Change the containerd data storage to `/home/containerd`:
 
 ```
-sed -i 's|^root =.*|root = /home/containerd|' /etc/containerd/config.toml
+sed -i 's|^root =.*|root = "/home/containerd"|' /etc/containerd/config.toml
 sudo mkdir -p /mnt/containerd
 sudo rm -rf /var/lib/containerd
 sudo systemctl restart containerd
